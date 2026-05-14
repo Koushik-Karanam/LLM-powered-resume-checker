@@ -39,28 +39,6 @@ PyTorch
 bitsandbytes
 Accelerate
 Project Structure
-LLM-Powered-Resume-Screener/
-│
-├── configs/
-│   ├── default.yaml
-│   └── llama3_8b_qlora.yaml
-│
-├── scripts/
-│   ├── synthetic_dataset.py
-│   ├── train_lora.py
-│   └── rank_resumes.py
-│
-├── server/
-│   └── app.py
-│
-├── web/
-│   ├── index.html
-│   ├── css/
-│   └── js/
-│
-├── data/
-├── outputs/
-└── README.md
 
 How It Works
 
